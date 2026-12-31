@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Culto Café | Café e cultura em Penedo</title>
+<meta name="description" content="Culto Café, cafeteria no Shopping Roda D'Água, em Penedo. Tortas, cafés, pão de queijo e um jeito diferente de tomar café.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--verde:#1c3a29;--musgo:#2c5a3f;--papel:#f4ecda;--tinta:#1b1510;--cafe:#9c4f20;--ouro:#e0b04c;--linha:#d9ccae}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'DM Sans',sans-serif;background:var(--papel);color:var(--tinta);line-height:1.55;font-size:17px;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Young Serif',serif;font-weight:400;line-height:1.08}
+a{color:inherit}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:72px 0}
+.rot{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--cafe);margin-bottom:14px;display:block}
+.esc .rot{color:var(--ouro)}
+.esc{background:var(--verde);color:var(--papel)}
+.btn{display:inline-block;padding:15px 24px;font-weight:700;text-decoration:none;background:var(--ouro);color:var(--tinta);border-radius:4px;border:2px solid var(--ouro);font-size:16px}
+.btn.o{background:transparent;color:var(--papel);border-color:var(--papel)}
+nav{position:sticky;top:0;z-index:20;background:var(--verde);color:var(--papel);border-bottom:1px solid #ffffff22}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:58px}
+nav b{font-family:'Young Serif',serif;font-weight:400;font-size:20px}
+nav a.btn{padding:8px 16px;font-size:14px}
+/* topo */
+.topo{background:var(--verde);color:var(--papel);padding:0}
+.topo .foto{aspect-ratio:1/1;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:36px 0 56px}
+.topo h1{font-size:clamp(40px,11vw,76px);margin-bottom:18px}
+.topo h1 em{color:var(--ouro);font-style:normal}
+.topo p{max-width:520px;color:#e9e0c8;margin-bottom:26px}
+.topo .bt{display:flex;gap:12px;flex-wrap:wrap}
+.faixa{background:var(--ouro);color:var(--tinta);padding:18px 0;font-weight:700}
+.faixa .w{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between;font-size:15px}
+/* vitrine */
+.cap{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:34px}
+.item{border-top:2px solid var(--tinta);padding-top:16px;min-width:0}
+.item .n{font-family:'Young Serif',serif;color:var(--cafe);font-size:15px}
+.item .pic{aspect-ratio:4/5;overflow:hidden;margin:12px 0 16px;background:#ddd}
+.item .pic img{width:100%;height:100%;object-fit:cover}
+.item h3{font-size:28px;margin-bottom:6px}
+.item p{margin-bottom:14px;color:#3d332a}
+.item a{font-weight:700;color:var(--cafe);text-underline-offset:4px}
+h2{font-size:clamp(32px,8vw,52px);margin-bottom:12px}
+.lead{max-width:560px;color:#4a3f33}
+/* frase */
+.frase{background:var(--cafe);color:var(--papel);text-align:center;padding:84px 0}
+.frase p{font-family:'Young Serif',serif;font-size:clamp(30px,8vw,56px);line-height:1.12;max-width:800px;margin-inline:auto}
+.frase small{display:block;margin-top:22px;letter-spacing:.14em;text-transform:uppercase;font-size:12px;font-weight:700;color:var(--papel)}
+/* casa */
+.casa .g{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;margin-top:28px}
+.casa .pic{aspect-ratio:4/5;overflow:hidden}.casa .pic.h{aspect-ratio:4/3}
+.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa p{color:#e3dac2;margin-bottom:14px}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.gal .pic{overflow:hidden;aspect-ratio:1/1}.gal .pic.t{grid-column:span 2;aspect-ratio:16/10}
+.gal img{width:100%;height:100%;object-fit:cover}
+/* depoimentos */
+.dep{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:30px}
+.dep blockquote{background:var(--papel);color:var(--tinta);padding:26px;border-radius:4px}
+.dep blockquote p{font-family:'Young Serif',serif;font-size:19px;line-height:1.4;margin-bottom:14px;white-space:pre-line}
+.dep cite{font-style:normal;font-size:14px;font-weight:700;color:var(--cafe)}
+.dep .est{color:var(--cafe);letter-spacing:3px;font-size:14px;display:block;margin-bottom:8px;-webkit-text-stroke:0}
+/* pedido */
+form{margin-top:28px;background:#fff8e8;border:2px solid var(--tinta);padding:24px;border-radius:4px}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}
+legend{font-family:'Young Serif',serif;font-size:22px;margin-bottom:12px}
+fieldset label{display:block;padding:13px 16px;border:2px solid var(--linha);border-radius:4px;cursor:pointer;background:#fff}
+fieldset label input{margin-right:10px;accent-color:var(--verde)}
+label:has(input[type=checkbox]:checked){background:var(--verde);color:var(--papel);border-color:var(--verde)}
+label:has(:focus-visible){outline:3px solid var(--ouro);outline-offset:2px}
+form>label{font-weight:700;display:block;margin-bottom:6px}
+form input[type=text]{width:100%;padding:13px;border:2px solid var(--linha);border-radius:4px;font:inherit;margin-bottom:16px;background:#fff}
+[data-msg]{font-size:15px;background:var(--papel);padding:14px;border-left:4px solid var(--cafe);margin-bottom:18px;color:#3d332a}
+form .btn{width:100%;text-align:center;background:var(--verde);border-color:var(--verde);color:var(--papel)}
+/* duvidas */
+details{border-bottom:1px solid #ffffff33;padding:18px 0}
+summary{cursor:pointer;font-family:'Young Serif',serif;font-size:21px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--ouro)}details[open] summary::after{content:"\2212"}
+summary::-webkit-details-marker{display:none}
+details p{margin-top:12px;color:#e3dac2;max-width:620px}
+/* horario */
+.hor .g{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;margin-top:26px}
+.hor table{width:100%;border-collapse:collapse}
+.hor td{padding:12px 0;border-bottom:1px solid var(--linha)}
+.hor td:last-child{text-align:right;font-weight:700}
+.hor .ad{font-size:18px}.hor .ad b{display:block;font-family:'Young Serif',serif;font-weight:400;font-size:26px;margin-bottom:8px}
+.hor .ad a.btn{margin-top:18px;background:var(--verde);border-color:var(--verde);color:var(--papel)}
+footer{background:var(--tinta);color:#cdbf9f;padding:34px 0 110px;font-size:14px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;text-align:center;transform:translateY(170%);transition:transform .3s;box-shadow:0 6px 20px #0005}
+.fixo.v{transform:none}
+@media(min-width:760px){
+ body{font-size:18px}section{padding:104px 0}
+ .topo .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:0;align-items:stretch;width:100%}
+ .topo .foto{aspect-ratio:auto;order:2;min-height:640px}
+ .topo .tx{padding:90px max(20px,calc((100vw - 1120px)/2)) 90px max(20px,calc((100vw - 1120px)/2));order:1;align-self:center}
+ .topo .tx{padding-right:48px}
+ .cap{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+ .casa .g{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;align-items:center}
+ .gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .pic.t{grid-column:span 2;aspect-ratio:auto}
+ .dep{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hor .g{grid-template-columns:repeat(2,minmax(0,1fr));gap:60px}
+ .fixo{display:none}
+}
+</style></head><body>
+<nav><div class="w"><b>Culto Café</b><a class="btn" data-btn data-botao-topo href="https://wa.me/5524992545656?text=Oi%2C%20Culto%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></nav>
+
+<header class="topo"><div class="w">
+ <div class="foto"><img src="img/torta.jpg" alt="Torta com massa trançada e chantilly" width="1080" height="1080" fetchpriority="high"></div>
+ <div class="tx">
+  <span class="rot" style="color:var(--ouro)" data-abre="0">Café e cultura · Penedo</span>
+  <h1 data-abre="1">Um jeito <em>diferente</em> de tomar café.</h1>
+  <p data-abre="2">Torta com chantilly, café coado, pão de queijo quentinho e uma estante de livros para ficar mais um pouco. No segundo andar do Shopping Roda D'Água.</p>
+  <div class="bt" data-cta-topo data-abre="3"><a class="btn" data-btn href="#pedido">Monte o seu pedido</a><a class="btn o" data-btn href="#horario">Horário e endereço</a></div>
+ </div></div></header>
+<div class="faixa"><div class="w"><span>4,9 de nota no Google</span><span>544 avaliações</span><span>Quinta a domingo</span></div></div>
+
+<section id="cardapio"><div class="w">
+ <span class="rot">Da mesa para a sua</span>
+ <h2>O que sai da cozinha</h2>
+ <p class="lead">Escolha o que está com vontade e peça direto no WhatsApp. Valores e o que tem hoje a casa responde na conversa.</p>
+ <div class="cap">
+  <article class="item" data-entra="sobe"><span class="n">01</span><div class="pic"><img src="img/torta-det.jpg" alt="Torta trançada com chantilly" loading="lazy"></div><h3>Torta com chantilly</h3><p>Massa trançada douradinha e uma colherada de chantilly. Para dividir, ou não.</p><a href="https://wa.me/5524992545656?text=Oi%2C%20Culto%20Caf%C3%A9%21%20Quero%20pedir%20a%20torta%20com%20chantilly.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" data-btn target="_blank" rel="noopener">Pedir esta</a></article>
+  <article class="item"><span class="n">02</span><div class="pic"><img src="img/cafe.jpg" alt="Xícara de café com fatia de bolo" loading="lazy"></div><h3>Café com bolo</h3><p>Café coado na xícara da casa, uma fatia ao lado e um biscoitinho no pires.</p><a href="https://wa.me/5524992545656?text=Oi%2C%20Culto%20Caf%C3%A9%21%20Quero%20pedir%20um%20caf%C3%A9%20com%20bolo.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" data-btn target="_blank" rel="noopener">Pedir este</a></article>
+  <article class="item"><span class="n">03</span><div class="pic"><img src="img/paes.jpg" alt="Cesta com pães de queijo" loading="lazy"></div><h3>Pão de queijo na cesta</h3><p>Chega quentinho, numa cesta forrada. Pede com um café e a tarde está feita.</p><a href="https://wa.me/5524992545656?text=Oi%2C%20Culto%20Caf%C3%A9%21%20Quero%20pedir%20o%20p%C3%A3o%20de%20queijo.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" data-btn target="_blank" rel="noopener">Pedir este</a></article>
+  <article class="item"><span class="n">04</span><div class="pic"><img src="img/latte.jpg" alt="Copo com bebida cremosa e borda de chocolate" loading="lazy"></div><h3>Bebida com borda de chocolate</h3><p>Para quem quer um café que também é sobremesa.</p><a href="https://wa.me/5524992545656?text=Oi%2C%20Culto%20Caf%C3%A9%21%20Quero%20pedir%20a%20bebida%20com%20borda%20de%20chocolate.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" data-btn target="_blank" rel="noopener">Pedir esta</a></article>
+  <article class="item"><span class="n">05</span><div class="pic"><img src="img/cafes.jpg" alt="Prateleira com cafés e potes" loading="lazy"></div><h3>Cafés e potes para levar</h3><p>A prateleira da casa tem cafés e potes para você levar um pouco do Culto para casa.</p><a href="https://wa.me/5524992545656?text=Oi%2C%20Culto%20Caf%C3%A9%21%20Quero%20saber%20o%20que%20tem%20na%20prateleira%20para%20levar." data-btn target="_blank" rel="noopener">Perguntar</a></article>
+ </div>
+</div></section>
+
+<div class="frase"><div class="w"><p data-palavras>Café bom pede conversa, livro na estante e tempo.</p><small>Culto Café · Café e Cultura</small></div></div>
+
+<section class="esc casa"><div class="w">
+ <span class="rot">A casa</span><h2>Entre, sente e fique um pouco</h2>
+ <div class="g">
+  <div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada do Culto Café" loading="lazy"></div></div>
+  <div><p>O Culto Café fica no segundo andar do Shopping Roda D'Água, em Penedo, Itatiaia. A fachada já avisa: um jeito diferente de tomar café.</p><p>Lá dentro tem estante de livros, cafés na prateleira e, segundo quem já foi, jogos de lógica para passar a espera da comida.</p><p>Quem passa por lá fala do atendimento de Seu Antônio e Dona Cristina.</p></div>
+ </div>
+ <div class="pic h" style="margin-top:36px"><img src="img/prateleira.jpg" alt="Estante com livros e prateleira de cafés" loading="lazy"></div>
+</div></section>
+
+<section><div class="w"><span class="rot">Pelo caminho</span><h2>Penedo com guarda-chuvas coloridos</h2>
+ <div class="gal">
+  <div class="pic t"><img src="img/guarda-chuvas.jpg" alt="Rua do shopping com guarda-chuvas coloridos no alto" loading="lazy" style="object-position:center 30%"></div>
+  <div class="pic"><img src="img/choc.jpg" alt="Borda de chocolate na bebida" loading="lazy"></div>
+  <div class="pic"><img src="img/torta.jpg" alt="Torta e chantilly" loading="lazy"></div>
+  <div class="pic"><img src="img/cafe.jpg" alt="Café e bolo" loading="lazy"></div>
+  <div class="pic"><img src="img/paes.jpg" alt="Pão de queijo" loading="lazy"></div>
+ </div></div></section>
+
+<section class="esc"><div class="w"><span class="rot">Quem já foi</span><h2>Quem deu 5 estrelas</h2>
+ <div class="dep">
+  <blockquote><span class="est">★★★★★</span><p>Maravilhoso! Se estiverem na região passem por lá! Recepção, trilha sonora, qualidade e custo benefício excelentes. Se gosta de limão sugiro o Café Romano.</p><cite>Daniela C., no Google</cite></blockquote>
+  <blockquote><span class="est">★★★★★</span><p>Ambiente maravilhoso, os anfitriões super simpáticos! E o que falar do bolo de milho com brigadeiro de milho</p><cite>Jessica A., no Google</cite></blockquote>
+  <blockquote><span class="est">★★★★★</span><p>A amabilidade da D. Cristina e do Sr. Antônio nos fizeram voltar. Os produtos salgados e doces são maravilhosos. Atmosfera do lugar encanta.
+Tudo caprichado e limpo.</p><cite>Antonio Carlos de S., no Google</cite></blockquote>
+  <blockquote><span class="est">★★★★★</span><p>Seu Antônio e Dona Cristina foram super simpáticos e acolhedores cmg e com a minha família! São uns amores.
+Gostamos muito e retornamos mais de uma vez para apreciar os doces que são maravilhosos e os chás, que também são uma delícia! Os lanches salgados também são ótimos, tudo muito caprichado.
+Vale muito a pena conhecer e se divertir com os jogos de lógica que eles disponibilizam para a espera da comida, rendeu boas risadas tentando resolve-los.
+Com certeza quando retornarmos para Penedo iremos fazer uma outra visita</p><cite>Victoria B., no Google</cite></blockquote>
+ </div></div></section>
+
+<section id="pedido"><div class="w"><span class="rot">Pedido</span><h2>Monte o seu pedido</h2><p class="lead">Marque o que quer, escreva algum detalhe e a mensagem vai pronta para o WhatsApp da casa.</p>
+<form data-pedido="5524992545656" data-oi="Oi, Culto Café! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+ <fieldset><legend>O que vai hoje?</legend>
+  <label><input type="checkbox" value="torta com chantilly" checked>Torta com chantilly</label>
+  <label><input type="checkbox" value="café com bolo">Café com bolo</label>
+  <label><input type="checkbox" value="pão de queijo">Pão de queijo</label>
+  <label><input type="checkbox" value="bebida com borda de chocolate">Bebida com borda de chocolate</label>
+  <label><input type="checkbox" value="café para levar">Café para levar</label>
+ </fieldset>
+ <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+ <p data-msg aria-live="polite">Oi, Culto Café! Vim pelo site e quero fazer um pedido.</p>
+ <a class="btn" data-btn data-envia href="https://wa.me/5524992545656" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+</form></div></section>
+
+<section class="esc"><div class="w"><span class="rot">Dúvidas</span><h2>Antes de ir</h2>
+ <details><summary>Como faço o pedido?</summary><p>Marque os itens em "Monte o seu pedido" e envie a mensagem pelo WhatsApp. A casa responde com o que tem hoje.</p></details>
+ <details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp: os valores a casa passa na conversa.</p></details>
+ <details><summary>Onde fica?</summary><p>No segundo andar do Shopping Roda D'Água, loja 24, Av. das Mangueiras, 1755, Penedo, Itatiaia.</p></details>
+ <details><summary>Que dias abre?</summary><p>De quinta a domingo. Quinta e sexta das 15h às 20h, sábado das 13h às 21h e domingo das 11h às 18h. De segunda a quarta fica fechado.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+</div></section>
+
+<section class="hor" id="horario"><div class="w"><span class="rot">Visite</span><h2>Horário e endereço</h2>
+ <div class="g"><table>
+  <tr><td>Segunda a quarta</td><td>Fechado</td></tr><tr><td>Quinta</td><td>15h às 20h</td></tr><tr><td>Sexta</td><td>15h às 20h</td></tr><tr><td>Sábado</td><td>13h às 21h</td></tr><tr><td>Domingo</td><td>11h às 18h</td></tr></table>
+  <div class="ad"><b>Shopping Roda D'Água</b>2º andar, loja 24<br>Av. das Mangueiras, 1755<br>Penedo, Itatiaia - RJ<br><a class="btn" data-btn href="https://maps.google.com/?cid=14047050191014250838" target="_blank" rel="noopener">Ver no mapa</a></div></div>
+</div></section>
+<footer><div class="w">Culto Café · Café e Cultura · Penedo, Itatiaia - RJ</div></footer>
+<a class="btn fixo" data-btn id="fixo" href="https://wa.me/5524992545656?text=Oi%2C%20Culto%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fixo').classList.toggle('v',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
